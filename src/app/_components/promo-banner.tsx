@@ -11,7 +11,7 @@ export default function PromoBanner() {
     <div className="promo-drop">
       <div
         role="region"
-        aria-label="Promo primavera DryHaus DH-x100"
+        aria-label="Promo verano 2027 DryHaus DHx100"
         className="promo-banner text-white"
       >
         <a
@@ -20,30 +20,25 @@ export default function PromoBanner() {
         >
           <span className="flex flex-col items-center gap-1 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-x-2">
             <span className="font-bold tracking-[0.08em] whitespace-nowrap">
-              PROMO PRIMAVERA
+              PROMO VERANO 2027
             </span>
             <span className="whitespace-nowrap">
               <span aria-hidden className="hidden sm:inline">
                 ·{" "}
               </span>
-              DH-x100 hasta 100 m2
+              DHx100 hasta 100 m2
             </span>
           </span>
           <span className="flex w-full max-w-full flex-col items-center sm:block">
             <span className="max-w-full whitespace-nowrap">
-              <span className="font-bold">Anticipo: $ 1.590.000</span> al
-              contado <span className="font-bold">+</span>
-            </span>
+              <span className="font-bold">Anticipo $1.590.000</span> al contado{" "}
+              <span className="font-bold">+</span>
+            </span>{" "}
             <span className="max-w-full whitespace-nowrap">
-              <span className="font-bold">12</span> cuotas de{" "}
-              <span className="font-bold">$ 189.000</span> con Visa/Mastercard
+              hasta <span className="font-bold">18</span> cuotas de{" "}
+              <span className="font-bold">$126.000</span> con Visa/Mastercard
             </span>
           </span>
-          <span>
-            <span className="text-center font-bold">ó</span> en{" "}
-            <span className="font-bold">6</span> cuotas de{" "}
-            <span className="font-bold">$ 643.000</span> con Visa/Mastercard
-          </span>{" "}
         </a>
       </div>
     </div>
